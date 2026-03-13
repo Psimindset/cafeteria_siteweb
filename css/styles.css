@@ -1,0 +1,17 @@
+:root{ --brand:#7c3aed; --brand-2:#f97316; }
+.navbar-brand span{color:var(--brand)}
+.hero{background:linear-gradient(135deg, rgba(124,58,237,.08), rgba(249,115,22,.08)); border-radius:1rem}
+.section-title{position:relative; display:inline-block}
+.section-title::after{content:""; position:absolute; left:0; bottom:-6px; width:60%; height:4px; background:var(--brand); border-radius:2px}
+.price{font-weight:700}
+.menu-img{object-fit:cover; height:280px}
+@media (max-width:576px){.menu-img{height:140px}}
+.brand{background:var(--brand); border-color:var(--brand)}
+.outline-brand{border-color:var(--brand); color:var(--brand)}
+.badge-dot{position:absolute; top:-4px; right:-6px}
+.cart-panel{position:fixed; top:0; right:0; height:100vh; width:360px; max-width:90vw; background:#fff; border-left:1px solid #e5e7eb; box-shadow:-8px 0 30px rgba(0,0,0,.06); transform:translateX(100%); transition:.25s ease; z-index:1080}
+.cart-panel.open{transform:translateX(0)}
+.cart-header{display:flex; align-items:center; justify-content:space-between; padding:.85rem 1rem; border-bottom:1px solid #eee}
+.cart-body{height:calc(100vh - 170px); overflow:auto; padding:1rem}
+.cart-footer{position:absolute; bottom:0; left:0; right:0; padding:1rem; border-top:1px solid #eee; background:#fff}
+.qty-btn{width:2rem; height:2rem; padding:0}
